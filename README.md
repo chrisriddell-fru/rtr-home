@@ -37,4 +37,11 @@ After it runs, redo these three edits by hand:
 - add `<script src="assets/show-elements.js" defer></script>` at the end of the page.
 
 ## Deploying
-The page is static: publish the repo root as is, for example to Cloudflare Pages. Keep `window.fundraiseup_livemode = false`.
+Live at **https://rtr-home.pages.dev** (Cloudflare Pages project `rtr-home`). To publish, run:
+
+```bash
+scripts/deploy.sh
+```
+
+The script uploads only `index.html`, `_headers` and `assets/`. You need to be signed in with `wrangler login`.
+Keep `window.fundraiseup_livemode = false`.
